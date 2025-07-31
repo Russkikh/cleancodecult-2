@@ -1,0 +1,65 @@
+.content-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 2rem;
+    color: #E0E0E0; /* Светло-серый текст для читаемости */
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.content-section {
+    background-color: rgba(10, 10, 10, 0.85); /* Полупрозрачный темный фон */
+    border-left: 2px solid #00FF00;
+    border-right: 2px solid #00FF00;
+    border-bottom: 2px solid #00FF00;
+    box-shadow: 0 10px 20px rgba(0, 255, 0, 0.2);
+    padding: 1.5rem 2rem;
+    margin-bottom: 2rem;
+    max-width: 800px;
+    width: 100%;
+}
+
+header.content-section {
+    text-align: center;
+    font-size: 2em;
+    font-weight: bold;
+    color: #00FF00;
+    border-top: 2px solid #00FF00; /* Хидеру добавим верхнюю рамку */
+}
+
+h1, h2, h3 {
+    color: #00FF00; /* Зеленый цвет для заголовков */
+    border-bottom: 1px solid #00FF00;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 0.75rem;
+    line-height: 1.6;
+}
+
+.list-title {
+    font-weight: bold;
+    margin-bottom: 1rem;
+    font-size: 1.1em;
+}
+
+blockquote {
+    border-left: 3px solid #00FF00;
+    padding-left: 1rem;
+    margin-left: 0;
+    font-style: italic;
+    color: #A0A0A0;
+}
+
+.mantra {
+    font-weight: bold;
+    margin-top: 1.5rem;
+}
