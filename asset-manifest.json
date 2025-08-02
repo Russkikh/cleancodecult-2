@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cleancodecult-2/static/css/main.379c0cf0.css",
+    "main.js": "/cleancodecult-2/static/js/main.b3c74093.js",
+    "static/js/453.24d2fe59.chunk.js": "/cleancodecult-2/static/js/453.24d2fe59.chunk.js",
+    "index.html": "/cleancodecult-2/index.html",
+    "main.379c0cf0.css.map": "/cleancodecult-2/static/css/main.379c0cf0.css.map",
+    "main.b3c74093.js.map": "/cleancodecult-2/static/js/main.b3c74093.js.map",
+    "453.24d2fe59.chunk.js.map": "/cleancodecult-2/static/js/453.24d2fe59.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.379c0cf0.css",
+    "static/js/main.b3c74093.js"
+  ]
+}
